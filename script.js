@@ -159,12 +159,57 @@ function getJson(url, required) {
       return {};
     });
 }
+const CAM_ID = "EO_1LWqsCNE";
+const CAM_TITLE = "Live Camera";
+
+const camStyle = document.createElement("style");
+camStyle.textContent =
+  ".cam{border:2px solid #15181a;background:#f4f7f1;box-shadow:4px 4px 0 #15181a;padding:10px;margin-bottom:18px}" +
+  ".cam h3{margin:0 0 8px;font-size:15px}" +
+  ".cam .frame{position:relative;width:100%;aspect-ratio:16/9;background:#15181a}" +
+  ".cam iframe{position:absolute;inset:0;width:100%;height:100%;border:0}";
+document.head.append(camStyle);
+
+function makeCam() {
+  const box = el("div", "cam");
+  box.append(el("h3", "", CAM_TITLE));
+  const frame = el("div", "frame");
+  const f = document.createElement("iframe");
+  f.src = "https://www.youtube.com/embed/" + CAM_ID + "?autoplay=1&mute=1&playsinline=1";
+  f.title = CAM_TITLE;
+  f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+  f.allowFullscreen = true;
+  f.loading = "lazy";
+  frame.append(f);
+  box.append(frame);
+  return box;
+}
+
+const cam = makeCam();
+
+function placeCam() {
+  const left = document.getElementById("leftBox");
+  if (!left) { feed.prepend(cam); return; }
+  left.hidden = false;
+  const l = left.getBoundingClientRect();
+  const f = feed.getBoundingClientRect();
+  const sideBySide = l.right <= f.left + 1;
+  if (sideBySide) {
+    left.append(cam);
+  } else {
+    feed.prepend(cam);
+    if (!left.children.length) left.hidden = true;
+  }
+}
+window.addEventListener("resize", placeCam);
+
 
 Promise.all([getJson("posts.json", true), getJson("sidebar.json", false)])
   .then(([data, side]) => {
     POSTS = data.posts || [];
     ADS = side.ads || [];
-    renderLeft(side);
+       renderLeft(side);
+    placeCam();
     const col = document.getElementById("adsCol");
     if (col) {
       ADS.forEach(a => col.append(makeAd(a)));
