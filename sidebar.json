@@ -2,8 +2,36 @@
   "left_title": "About Keglam Media",
   "left_summary": "Write a short summary of the company here.",
   "left_contact": "dpwatz@keglammedia.com\n(000) 000-0000",
+  "cams": [
+    {
+      "title": "Flagstaff, AZ",
+      "link": "https://www.youtube.com/watch?v=7xdHH9KMSVk"
+    },
+    {
+      "title": "Bay City, MI",
+      "link": "https://www.youtube.com/watch?v=F03WDYyZ4sU"
+    },
+    {
+      "title": "Indianapolis, IN",
+      "link": "https://www.outdooractive.com/en/webcam/indianapolis-garfield-park-i-65-11-049-050-cam-east-st-madison-ave/810419342/"
+    },
+    {
+      "title": "Bay City, MI",
+      "link": "https://www.youtube.com/watch?v=F03WDYyZ4sU"
+    }
+  ],
   "ads": [
-    { "title": "Your ad here", "text": "Advertise with Keglam Media. Email us for rates.", "image": "", "link": "mailto:dpwatz@keglammedia.com" },
-    { "title": "Second ad", "text": "Text or a picture both work.", "image": "", "link": "" }
+    {
+      "title": "Your ad here",
+      "text": "Advertise with Keglam Media. Email us for rates.",
+      "image": "",
+      "link": "mailto:dpwatz@keglammedia.com"
+    },
+    {
+      "title": "Second ad",
+      "text": "Text or a picture both work.",
+      "image": "",
+      "link": ""
+    }
   ]
 }
