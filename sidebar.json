@@ -1,23 +1,27 @@
 {
   "left_title": "About Keglam Media",
-  "left_summary": "Write a short summary of the company here.",
+  "left_summary": "Keglam Media",
   "left_contact": "dpwatz@keglammedia.com\n(000) 000-0000",
   "cams": [
     {
-      "title": "Flagstaff, AZ",
-      "link": "https://www.youtube.com/watch?v=7xdHH9KMSVk"
+      "title": "New York Time Square",
+      "link": "https://www.youtube.com/watch?v=ZxCeWQ3Lcig"
     },
     {
-      "title": "Bay City, MI",
-      "link": "https://www.youtube.com/watch?v=F03WDYyZ4sU"
+      "title": "Chicago River",
+      "link": "https://www.youtube.com/watch?v=WK6MoQ-Wwnc"
     },
     {
-      "title": "Indianapolis, IN",
-      "link": "https://www.outdooractive.com/en/webcam/indianapolis-garfield-park-i-65-11-049-050-cam-east-st-madison-ave/810419342/"
+      "title": "London",
+      "link": "https://www.youtube.com/watch?v=JBfaZmbobr8"
     },
     {
-      "title": "Bay City, MI",
-      "link": "https://www.youtube.com/watch?v=F03WDYyZ4sU"
+      "title": "Venice",
+      "link": "https://www.youtube.com/watch?v=nviU2HYj-Jc"
+    },
+    {
+      "title": "Amsterdam",
+      "link": "https://www.youtube.com/watch?v=Gd9d4q6WvUY"
     }
   ],
   "ads": [
