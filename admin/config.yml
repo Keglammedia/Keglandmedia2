@@ -40,7 +40,7 @@ collections:
           - { label: Left box title, name: left_title, widget: string, required: false }
           - { label: Company summary, name: left_summary, widget: text, required: false }
           - { label: Contact details, name: left_contact, widget: text, required: false, hint: "One item per line: email, phone, address" }
-                    - label: Live cameras (up to 5)
+          - label: Live cameras (up to 5)
             name: cams
             widget: list
             max: 5
